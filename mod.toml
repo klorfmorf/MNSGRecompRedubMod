@@ -1,36 +1,32 @@
-# Config file for an example Majora's Mask: Recompiled mod.
-
 # Fields that end up in the mod's manifest.
 [manifest]
 
 # Unique ID of this mod. Pick something long enough that it'll never be the same as any other mod.
 # The name displayed in the mod management menu is separate from this so this doesn't need to be human readable.
-id = "mnsg_recomp_mod_template"
+id = "redub_mod"
 
 # Version of this mod.
 version = "1.0.0"
 
 # The name that will show up for this mod in the mod menu. This should be human readable.
-display_name = "Test Mod"
+display_name = "Redub Mod"
 
 # The description that will show up when this mod is displayed in the mod menu. This should be human readable.
 description =  """
-This is an example mod for Mystical Ninja Starring Goemon: Recompiled that can be used as a template for creating mods. \
-When this mod is enabled, a string of text will appear in the top left corner of the screen.
-
-For more details, see https://github.com/klorfmorf/MNSGRecompModTemplate."""
+This mod restores the original Japanese voice acting from cutscenes that were removed in the international releases of Mystical Ninja Starring Goemon. \
+Experience the game as it was originally intended with full voice acting during opening and ending cinematics."""
 
 # A short description that will show up in this mod's entry in the mod list. This should be human readable and kept short
 # to prevent it from being cut off due to the limited space.
-short_description = "Display a string of text in the top left corner of the screen."
+short_description = "Restores Japanese voice acting to cutscenes that were silent in the international releases."
 
 # Authors of this mod.
-authors = [ "Your name here" ]
+authors = [ "klorfmorf", "abyssonym" ]
 
 # ID of the target recomp game.
 game_id = "mnsg"
 
-# Minimum version of the target recomp (e.g. Zelda 64: Recompiled) that this mod can run on.
+# Minimum version of the target recomp (e.g. Goemon 64: Recompiled) that this mod can run on.
 minimum_recomp_version = "0.1.0"
 
 # Dependency mods. Each entry is the mod's ID and then an optional minimum version of the dependency mod.
@@ -52,7 +48,7 @@ native_libraries = [
 elf_path = "build/mod.elf"
 
 # Output mod filename.
-mod_filename = "mnsg_recomp_mod_template"
+mod_filename = "redub_mod"
 
 # Reference symbol files.
 func_reference_syms_file = "Goemon64RecompSyms/mnsg.us.syms.toml"
@@ -60,30 +56,3 @@ data_reference_syms_files = [ "Goemon64RecompSyms/mnsg.us.datasyms.toml" ]
 
 # Additional files to include in the mod.
 additional_files = [ ]
-
-[[manifest.config_options]]
-id = "enum_option"
-name = "Enum Option"
-description = "Test enum config option"
-type = "Enum"
-options = [ "First", "Second" ]
-default = "First"
-
-[[manifest.config_options]]
-id = "number_option"
-name = "Number Option"
-description = "Test number config option."
-type = "Number"
-min = 0
-max = 10
-step = 0.1
-precision = 1
-percent = false
-default = 1
-
-[[manifest.config_options]]
-id = "string_option"
-name = "String Option"
-description = "Test string config option."
-type = "String"
-default = "Lorem Ipsum"
